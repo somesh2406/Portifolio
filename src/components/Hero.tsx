@@ -79,14 +79,14 @@ export default function Hero({
         {/* Hero content */}
         <div className="absolute bottom-[clamp(1.5rem,5vh,5rem)] left-5 z-50 max-w-87.5 sm:left-8 sm:max-w-xl md:left-12 lg:max-w-2xl">
           <p
-            className="hero-rise text-[10px] font-semibold tracking-[0.18em] text-white/75 sm:text-xs"
+            className="hero-rise font-mono text-[10px] font-semibold tracking-[0.18em] text-white/75 sm:text-xs"
             style={{ animationDelay: "0.15s" }}
           >
             SOFTWARE DEVELOPMENT ENGINEER
           </p>
 
           <h1
-            className="hero-rise mt-4 text-[clamp(2.5rem,6vw,5.5rem)] leading-[0.94] tracking-[-0.09em] text-white"
+            className="hero-rise mt-4 text-[clamp(2.5rem,6vw,5.5rem)] leading-[0.94] tracking-[-0.045em] text-white"
             style={{ animationDelay: "0.3s" }}
           >
             I build software
@@ -115,11 +115,11 @@ export default function Hero({
                   behavior: "smooth",
                 })
               }
-              className="group relative overflow-hidden rounded-full bg-white px-7 py-3 text-sm font-semibold text-gray-900 shadow-lg shadow-black/20 transition-transform duration-300 hover:scale-[1.04] active:scale-95 sm:px-8 sm:py-3.5"
+              className="group relative overflow-hidden rounded-full bg-ember px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-ember/30 transition-transform duration-300 hover:scale-[1.04] active:scale-95 sm:px-8 sm:py-3.5"
             >
               <span className="relative z-10">View my work</span>
 
-              <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/60 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+              <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/35 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
             </button>
 
             <button
@@ -129,7 +129,7 @@ export default function Hero({
                   behavior: "smooth",
                 })
               }
-              className="rounded-full border border-white/30 bg-black/20 px-6 py-3 text-sm font-medium text-white backdrop-blur-md transition-colors hover:bg-white/10"
+              className="rounded-full border border-white/30 bg-black/20 px-6 py-3 text-sm font-medium text-white backdrop-blur-md transition-colors hover:bg-white/10 hover:border-white/60"
             >
               Let's connect
             </button>
@@ -137,7 +137,7 @@ export default function Hero({
         </div>
 
         {/* Scroll indicator */}
-        <div className="absolute bottom-[clamp(1rem,3vh,1.75rem)] right-6 z-50 hidden items-center gap-2 text-[9px] font-semibold tracking-[0.18em] text-white/50 lg:flex">
+        <div className="absolute bottom-[clamp(1rem,3vh,1.75rem)] right-6 z-50 hidden items-center gap-2 font-mono text-[9px] font-semibold tracking-[0.18em] text-white/50 lg:flex">
           SCROLL TO EXPLORE
           <ArrowDown size={12} />
         </div>

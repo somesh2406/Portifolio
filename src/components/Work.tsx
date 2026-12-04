@@ -4,7 +4,7 @@ import SectionHeading from "./SectionHeading";
 
 export default function Work() {
   return (
-    <section id="work" className="scroll-mt-20 bg-[#0c0d12] px-5 py-24 text-white sm:px-8 sm:py-32 md:px-12">
+    <section id="work" className="scroll-mt-20 bg-ink px-5 py-24 text-white sm:px-8 sm:py-32 md:px-12">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="03 / SELECTED WORK"

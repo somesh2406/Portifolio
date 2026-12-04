@@ -41,7 +41,7 @@ export default function Engineering() {
     >
       <div className="mx-auto max-w-7xl">
         <SectionHeading
-          eyebrow="04 / ENGINEERING"
+          eyebrow="05 / ENGINEERING"
           dark
           title={
             <>
@@ -59,7 +59,7 @@ export default function Engineering() {
               key={layer.number}
               className="group grid gap-5 rounded-xl border border-white/10 bg-white/[0.025] p-5 transition-colors hover:bg-white/[0.06] sm:p-7 md:grid-cols-[80px_220px_1fr] md:items-center"
             >
-              <span className="text-[10px] tracking-[0.14em] text-white/25">
+              <span className="font-mono text-[10px] tracking-[0.14em] text-white/25">
                 {layer.number}
               </span>
 
@@ -71,7 +71,7 @@ export default function Engineering() {
                 {layer.items.map((item) => (
                   <span
                     key={item}
-                    className="rounded-full border border-white/10 px-3 py-1.5 text-[10px] text-white/45 transition-colors group-hover:border-white/20 group-hover:text-white/70"
+                    className="rounded-full border border-white/10 px-3 py-1.5 text-[10px] text-white/45 transition-colors group-hover:border-ember/40 group-hover:text-white/80"
                   >
                     {item}
                   </span>

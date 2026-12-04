@@ -15,8 +15,8 @@ export default function SectionHeading({
     <div className="grid gap-6 md:grid-cols-[0.8fr_2fr] md:gap-12">
       <div
         className={[
-          "text-[10px] font-semibold tracking-[0.18em]",
-          dark ? "text-white/40" : "text-gray-400",
+          "font-mono text-[10px] tracking-[0.18em]",
+          dark ? "text-ember/90" : "text-ember",
         ].join(" ")}
       >
         {eyebrow}
@@ -25,8 +25,8 @@ export default function SectionHeading({
       <div>
         <h2
           className={[
-            "text-4xl leading-[0.98] tracking-[-0.07em] sm:text-5xl md:text-6xl",
-            dark ? "text-white" : "text-gray-950",
+            "font-normal text-4xl leading-[1] tracking-[-0.035em] sm:text-5xl md:text-6xl",
+            dark ? "text-white" : "text-ink",
           ].join(" ")}
         >
           {title}
@@ -36,7 +36,7 @@ export default function SectionHeading({
           <p
             className={[
               "mt-6 max-w-2xl text-sm leading-7 sm:text-base",
-              dark ? "text-white/60" : "text-gray-500",
+              dark ? "text-white/60" : "text-muted",
             ].join(" ")}
           >
             {description}

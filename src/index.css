@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap');
 
 @import "tailwindcss";
 
@@ -12,8 +12,28 @@
   font-display: swap;
 }
 
-* {
-  font-family: 'JetBrains Mono', monospace;
+@theme {
+  --color-paper: #f7f4ee;
+  --color-sand: #e7dbcb;
+  --color-sand-deep: #d8c8b3;
+  --color-ink: #16140f;
+  --color-ink-soft: #24211b;
+  --color-muted: #6f685e;
+  --color-line: #e3ddd3;
+  --color-ember: #e4572e;
+  --color-ember-soft: #f4b9a6;
+  --font-sans: 'Host Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+}
+
+::selection {
+  background: var(--color-ember);
+  color: #fff;
 }
 
 html {
@@ -30,7 +50,7 @@ body,
 
 body {
   overflow-x: hidden;
-  background: #000;
+  background: var(--color-ink);
 }
 
 button,
@@ -38,9 +58,7 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
-.font-helvetica-neue {
-  font-family: 'JetBrains Mono', monospace;
-}
+
 
 /* ----------------------------------------
    HERO

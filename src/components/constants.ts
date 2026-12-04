@@ -7,8 +7,8 @@ export const navItems = [
   { label: "About", id: "about" },
   { label: "Experience", id: "experience" },
   { label: "Work", id: "work" },
-  { label: "Engineering", id: "engineering" },
   { label: "Stack", id: "stack" },
+  { label: "Engineering", id: "engineering" },
   { label: "Contact", id: "contact" },
 ];
 
@@ -68,7 +68,6 @@ export type Project = {
   title: string;
   stack: string[];
   points: string[];
-  color: string;
 };
 
 export const projects: Project[] = [
@@ -82,7 +81,6 @@ export const projects: Project[] = [
       "Tiered storage: ClickHouse for hot analytics, Iceberg + Apache Polaris for history, RustFS for raw evidence, Redis for caching.",
       "React/TanStack console reconstructing user journeys, sessions and error timelines; SDKs shipped for Maven, Go and npm.",
     ],
-    color: "#7c6cff",
   },
   {
     id: "registry",
@@ -94,7 +92,6 @@ export const projects: Project[] = [
       "Maven/npm-style portal with dashboard, metadata onboarding, install commands and download counts.",
       "Owned research → production on on-prem Linux with Docker, Bash automation and Jenkins.",
     ],
-    color: "#2fd6b5",
   },
   {
     id: "sso",
@@ -106,7 +103,6 @@ export const projects: Project[] = [
       "Integrated across LOS products: React Native, Angular/React web, Go & Java services, native Android, LMS.",
       "Coordinated logout across instances and launched apps using Redis events + WebSocket notifications.",
     ],
-    color: "#ff8a5c",
   },
   {
     id: "crypto",
@@ -118,7 +114,6 @@ export const projects: Project[] = [
       "HashiCorp Vault integration for centralized key storage and rotation.",
       "Single-install adoption via automated Jenkins publishing to the internal package platform.",
     ],
-    color: "#f2c94c",
   },
   {
     id: "los",
@@ -130,7 +125,6 @@ export const projects: Project[] = [
       "Published Loan Journey Visualizer, a reusable npm package for loan stages, status and actors.",
       "REST APIs in Java/Spring Boot; resolved production defects across backend and Android.",
     ],
-    color: "#5cb8ff",
   },
   {
     id: "nimble",
@@ -142,7 +136,6 @@ export const projects: Project[] = [
       "Resilient vendor integrations with mappings, JSON processing and failure handling.",
       "Faster APIs by profiling endpoints and optimizing SQL Server queries and indexes.",
     ],
-    color: "#ff6fa8",
   },
 ];
 

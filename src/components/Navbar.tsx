@@ -42,8 +42,8 @@ export default function Navbar({
               className={[
                 "rounded-full px-3 py-1.5 text-sm font-medium transition-all duration-300",
                 activeSection === item.id ?
-                  "bg-white text-gray-900"
-                : "text-gray-300 hover:bg-white/10 hover:text-white",
+                  "bg-white text-ink"
+                : "text-white/70 hover:bg-white/10 hover:text-white",
               ].join(" ")}
             >
               {item.label}
@@ -53,7 +53,7 @@ export default function Navbar({
           {/* <button
             type="button"
             onClick={() => scrollTo("contact")}
-            className="ml-1 rounded-full bg-white px-5 py-1.5 text-sm font-semibold text-gray-900 transition-transform hover:scale-[1.04] hover:bg-gray-100"
+            className="ml-1 rounded-full bg-white px-5 py-1.5 text-sm font-semibold text-ink transition-transform hover:scale-[1.04] hover:bg-white"
           >
             Connect
           </button> */}
@@ -97,8 +97,8 @@ export default function Navbar({
             type="button"
             onClick={() => scrollTo(item.id)}
             className={[
-              "block w-full border-b border-gray-100 py-3.5 text-left text-sm font-medium",
-              activeSection === item.id ? "text-gray-950" : "text-gray-500",
+              "block w-full border-b border-line py-3.5 text-left text-sm font-medium",
+              activeSection === item.id ? "text-ink" : "text-muted",
             ].join(" ")}
           >
             {item.label}
@@ -108,7 +108,7 @@ export default function Navbar({
         <button
           type="button"
           onClick={() => scrollTo("contact")}
-          className="mt-5 w-full rounded-full bg-gray-950 py-3 text-sm font-semibold text-white"
+          className="mt-5 w-full rounded-full bg-ink py-3 text-sm font-semibold text-white"
         >
           Connect
         </button>

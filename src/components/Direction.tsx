@@ -1,14 +1,14 @@
 export default function Direction() {
   return (
-    <section className="bg-[#f5f5f3] px-5 py-24 sm:px-8 sm:py-32 md:px-12">
+    <section className="bg-[#efe8dd] px-5 py-24 sm:px-8 sm:py-32 md:px-12">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 md:grid-cols-[0.8fr_2fr]">
-          <div className="text-[10px] font-semibold tracking-[0.18em] text-gray-400">
+          <div className="font-mono text-[10px] font-semibold tracking-[0.18em] text-muted/80">
             06 / NOW
           </div>
 
           <div>
-            <h2 className="max-w-4xl text-4xl leading-[0.98] tracking-[-0.07em] text-gray-950 sm:text-5xl md:text-6xl">
+            <h2 className="max-w-4xl text-4xl leading-[0.98] tracking-[-0.035em] text-ink sm:text-5xl md:text-6xl">
               Going deeper into
               <br />
               the machinery.
@@ -16,35 +16,35 @@ export default function Direction() {
 
             <div className="mt-16 grid gap-5 md:grid-cols-3">
               <div className="rounded-2xl bg-white p-7">
-                <span className="text-[10px] tracking-[0.16em] text-gray-400">
+                <span className="font-mono text-[10px] tracking-[0.16em] text-muted/80">
                   LEARNING
                 </span>
 
-                <h3 className="mt-10 text-xl tracking-[-0.04em]">Kubernetes</h3>
+                <h3 className="mt-10 text-xl tracking-[-0.02em]">Kubernetes</h3>
 
-                <p className="mt-3 text-sm leading-6 text-gray-500">
+                <p className="mt-3 text-sm leading-6 text-muted">
                   Container orchestration and production application operations.
                 </p>
               </div>
 
               <div className="rounded-2xl bg-white p-7">
-                <span className="text-[10px] tracking-[0.16em] text-gray-400">
+                <span className="font-mono text-[10px] tracking-[0.16em] text-muted/80">
                   LEARNING
                 </span>
 
-                <h3 className="mt-10 text-xl tracking-[-0.04em]">Terraform</h3>
+                <h3 className="mt-10 text-xl tracking-[-0.02em]">Terraform</h3>
 
-                <p className="mt-3 text-sm leading-6 text-gray-500">
+                <p className="mt-3 text-sm leading-6 text-muted">
                   Infrastructure as code and repeatable cloud infrastructure.
                 </p>
               </div>
 
-              <div className="rounded-2xl bg-gray-950 p-7 text-white">
-                <span className="text-[10px] tracking-[0.16em] text-white/40">
+              <div className="rounded-2xl bg-ink p-7 text-white">
+                <span className="font-mono text-[10px] tracking-[0.16em] text-white/40">
                   DIRECTION
                 </span>
 
-                <h3 className="mt-10 text-xl tracking-[-0.04em]">
+                <h3 className="mt-10 text-xl tracking-[-0.02em]">
                   Platform Engineering
                 </h3>
 

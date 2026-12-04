@@ -6,8 +6,7 @@ import Engineering from "./components/Engineering";
 import Experience from "./components/Experience";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
-import Converge from "./components/Converge";
-import SkillWeb from "./components/SkillWeb";
+import Showcase from "./components/Showcase";
 import Work from "./components/Work";
 import { navItems } from "./components/constants";
 
@@ -158,11 +157,7 @@ function App() {
 
   return (
     <div
-      className="min-h-screen bg-white tracking-[-0.02em]"
-      style={{
-        fontFamily: "'JetBrains Mono', monospace",
-      }}
-    >
+      className="min-h-screen bg-paper font-sans tracking-[-0.01em] text-ink">
       <Navbar
         activeSection={activeSection}
         mobileOpen={mobileOpen}
@@ -174,10 +169,9 @@ function App() {
 
         <About />
         <Experience />
-        <Converge />
         <Work />
+        <Showcase />
         <Engineering />
-        <SkillWeb />
         <Direction />
         <Contact />
       </main>
