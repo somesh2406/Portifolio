@@ -6,7 +6,8 @@ import Engineering from "./components/Engineering";
 import Experience from "./components/Experience";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
-import Stack from "./components/Stack";
+import Converge from "./components/Converge";
+import SkillWeb from "./components/SkillWeb";
 import Work from "./components/Work";
 import { navItems } from "./components/constants";
 
@@ -173,9 +174,10 @@ function App() {
 
         <About />
         <Experience />
+        <Converge />
         <Work />
         <Engineering />
-        <Stack />
+        <SkillWeb />
         <Direction />
         <Contact />
       </main>

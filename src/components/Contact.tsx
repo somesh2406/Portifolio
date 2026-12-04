@@ -1,11 +1,12 @@
 import { ArrowUp, ArrowUpRight } from "lucide-react";
+import Globe from "./Globe";
 import { EMAIL, GITHUB_URL, LINKEDIN_URL } from "./constants";
 
 export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative min-h-[75vh] scroll-mt-20 overflow-hidden bg-[#080808] px-5 py-24 text-white sm:px-8 sm:py-32 md:px-12"
+      className="relative min-h-screen pb-[420px] scroll-mt-20 overflow-hidden bg-[#0c0d12] px-5 py-24 text-white sm:px-8 sm:py-32 md:px-12"
     >
       <div className="pointer-events-none absolute inset-0 opacity-[0.08]">
         <svg className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
@@ -29,6 +30,7 @@ export default function Contact() {
         </svg>
       </div>
 
+      <Globe />
       <div className="relative z-10 mx-auto flex min-h-[55vh] max-w-7xl flex-col justify-between">
         <div>
           <p className="text-[10px] font-semibold tracking-[0.18em] text-white/35">
@@ -38,7 +40,7 @@ export default function Contact() {
           <h2 className="mt-8 max-w-5xl text-5xl leading-[0.9] tracking-[-0.08em] sm:text-7xl md:text-8xl">
             Let's build
             <br />
-            something useful.
+            <span className="bg-gradient-to-r from-[#7c6cff] via-[#5cb8ff] to-[#2fd6b5] bg-clip-text text-transparent">something useful.</span>
           </h2>
 
           <p className="mt-8 max-w-xl text-sm leading-7 text-white/45 sm:text-base">
