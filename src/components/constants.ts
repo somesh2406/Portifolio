@@ -1,14 +1,14 @@
 export const LINKEDIN_URL = "https://www.linkedin.com/in/someswara-rao-gorle/";
 export const GITHUB_URL = "https://github.com/somesh2406/";
-export const EMAIL = "someshg2406@gmail.com";
+export const EMAIL = "someswara879@gmail.com";
 
 export const navItems = [
   { label: "Home", id: "home" },
   { label: "About", id: "about" },
   { label: "Experience", id: "experience" },
   { label: "Work", id: "work" },
-  { label: "Engineering", id: "engineering" },
   { label: "Stack", id: "stack" },
+  { label: "Engineering", id: "engineering" },
   { label: "Contact", id: "contact" },
 ];
 
@@ -47,33 +47,109 @@ export const arcData = [
   },
 ];
 
-export const coreStack = [
-  "React",
-  "Go",
-  "Java",
-  "Platform Engineering",
-  "SSO",
-  "CI/CD",
+export const skillGroups: { title: string; items: string[] }[] = [
+  { title: "Languages", items: ["Go", "TypeScript", "SQL", "Python", "Java"] },
+  { title: "Architecture", items: ["Microservices", "Modular Monolith", "Monorepo", "Event-Driven", "Distributed Systems"] },
+  { title: "Backend & APIs", items: ["Spring Boot", "Spring Data JPA", "Hibernate", "REST", "gRPC", "WebSockets", "Swagger"] },
+  { title: "Messaging & Caching", items: ["Apache Kafka", "CloudEvents", "Outbox Pattern", "Dead-Letter Queues", "Idempotency", "Redis"] },
+  { title: "Data & Storage", items: ["SQL Server", "PostgreSQL", "ClickHouse", "Apache Iceberg", "MinIO", "Query Optimization"] },
+  { title: "Security & Identity", items: ["SSO", "OAuth 2.0", "OIDC", "SAML 2.0", "JWT", "RBAC", "HashiCorp Vault"] },
+  { title: "Frontend & Mobile", items: ["React", "React Native", "Vite", "TanStack Query", "Tailwind CSS", "Redux Toolkit", "RTK Query"] },
+  { title: "SDKs & Packaging", items: ["Rust FFI", "JNI", "WebAssembly", "Maven", "npm", "Go modules", "NuGet", "PyPI"] },
+  { title: "DevOps & Testing", items: ["Docker", "Kubernetes", "NGINX", "Jenkins CI/CD", "Git", "Azure DevOps", "Linux", "JUnit 5"] },
+  { title: "Observability & AI", items: ["OpenTelemetry", "Prometheus", "Grafana", "Distributed Tracing", "LLMs", "RAG", "Tool Calling", "MCP"] },
 ];
 
-export const workingStack = [
-  "React Native",
-  "TypeScript",
-  "Vite",
-  "Tailwind CSS",
-  "Rust",
-  "Redis",
-  "Kafka",
-  "Android",
-  "Docker",
-  "Jenkins",
-  "Linux",
-  "Nginx",
-  "Azure",
-  "Bash",
+export const allSkills = skillGroups.flatMap((g) => g.items);
+
+export type Project = {
+  id: string;
+  category: string;
+  title: string;
+  stack: string[];
+  points: string[];
+};
+
+export const projects: Project[] = [
+  {
+    id: "observa",
+    category: "PLATFORM · OBSERVABILITY",
+    title: "Observa — User & Application Observability",
+    stack: ["Go", "Kafka", "ClickHouse", "Iceberg", "RustFS", "Kubernetes", "React"],
+    points: [
+      "End-to-end traceability of user actions, sessions and errors across all org apps — Go microservices ingest CloudEvents via Envoy Gateway and stream through Kafka.",
+      "Tiered storage: ClickHouse for hot analytics, Iceberg + Apache Polaris for history, RustFS for raw evidence, Redis for caching.",
+      "React/TanStack console reconstructing user journeys, sessions and error timelines; SDKs shipped for Maven, Go and npm.",
+    ],
+  },
+  {
+    id: "registry",
+    category: "PLATFORM · DEVELOPER EXPERIENCE",
+    title: "Internal Package Platform",
+    stack: ["Go", "React", "TanStack", "MSSQL", "MinIO", "Docker", "Jenkins"],
+    points: [
+      "In-house artifact registry for 5 ecosystems — Go, Maven, PyPI, npm, NuGet — via protocol adapters on a shared Go gateway.",
+      "Maven/npm-style portal with dashboard, metadata onboarding, install commands and download counts.",
+      "Owned research → production on on-prem Linux with Docker, Bash automation and Jenkins.",
+    ],
+  },
+  {
+    id: "sso",
+    category: "IDENTITY · SECURITY",
+    title: "Enterprise SSO & Application Access Portal",
+    stack: ["Go", "React", "Vite", "Tailwind", "MSSQL", "Redis", "WebSockets"],
+    points: [
+      "One-click access to assigned apps with OIDC and SAML 2.0 launching — used by all clients.",
+      "Integrated across LOS products: React Native, Angular/React web, Go & Java services, native Android, LMS.",
+      "Coordinated logout across instances and launched apps using Redis events + WebSocket notifications.",
+    ],
+  },
+  {
+    id: "crypto",
+    category: "SECURITY · SDK",
+    title: "Cross-Platform Crypto SDK",
+    stack: ["Rust", "JNI", "FFI", "WebAssembly", "Vault", "Jenkins"],
+    points: [
+      "Rust core for encryption, decryption and hashing exposed via JNI, FFI and WASM for Java, Android, React, Angular and React Native.",
+      "HashiCorp Vault integration for centralized key storage and rotation.",
+      "Single-install adoption via automated Jenkins publishing to the internal package platform.",
+    ],
+  },
+  {
+    id: "los",
+    category: "LENDING · MOBILE",
+    title: "Vehicle Loan Origination System",
+    stack: ["React Native", "TypeScript", "Redux Toolkit", "RTK Query", "Spring Boot"],
+    points: [
+      "Re-architected the RN codebase with TypeScript, RTK Query, custom hooks and config-driven forms — foundation for all Android app revamps.",
+      "Published Loan Journey Visualizer, a reusable npm package for loan stages, status and actors.",
+      "REST APIs in Java/Spring Boot; resolved production defects across backend and Android.",
+    ],
+  },
+  {
+    id: "nimble",
+    category: "LENDING · INTEGRATIONS",
+    title: "Nimble — MSME Loan Origination",
+    stack: ["Java", "Spring Boot", "SQL Server", "REST"],
+    points: [
+      "Automated onboarding & credit checks via CRIF High Mark, Account Aggregator, DigiLocker, Surepass and Karza.",
+      "Resilient vendor integrations with mappings, JSON processing and failure handling.",
+      "Faster APIs by profiling endpoints and optimizing SQL Server queries and indexes.",
+    ],
+  },
 ];
 
-export const learningStack = ["Kubernetes", "Terraform"];
+export const roles = [
+  { period: "Apr 2026 — Present", title: "Software Development Engineer (Band E2)" },
+  { period: "Dec 2024 — Mar 2026", title: "Associate Software Engineer" },
+  { period: "Nov 2023 — Nov 2024", title: "Software Engineering Trainee" },
+];
+
+export const awards = [
+  "Star Performer Award — Craft Silicon Fintech",
+  "First Prize, Tech Stop (company-wide AI challenge) — Go credit-bureau report explainer with RAG + LLM tool calling",
+  "Java Full Stack Web Development — Tap Academy",
+];
 
 export function polarPoint(
   centerX: number,

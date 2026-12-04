@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="scroll-mt-20 bg-white px-5 py-24 sm:px-8 sm:py-32 md:px-12"
+      className="scroll-mt-20 bg-paper px-5 py-24 sm:px-8 sm:py-32 md:px-12"
     >
       <div className="mx-auto max-w-7xl">
         <SectionHeading
@@ -19,7 +19,7 @@ export default function About() {
           description="I work across multiple layers of software engineering — from user-facing applications and backend services to developer platforms and delivery infrastructure."
         />
 
-        <div className="mt-20 grid gap-px overflow-hidden rounded-2xl border border-gray-200 bg-gray-200 md:grid-cols-3">
+        <div className="mt-20 grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-3">
           {[
             {
               number: "01",
@@ -37,28 +37,28 @@ export default function About() {
               text: "Developer tooling, package infrastructure, SDKs, design systems and CI/CD.",
             },
           ].map((item) => (
-            <div key={item.number} className="bg-white p-7 sm:p-9">
-              <span className="text-[10px] font-semibold tracking-[0.16em] text-gray-400">
+            <div key={item.number} className="group bg-paper p-7 transition-colors duration-300 hover:bg-white sm:p-9">
+              <span className="font-mono text-[10px] font-semibold tracking-[0.16em] text-muted/80">
                 {item.number}
               </span>
 
-              <h3 className="mt-14 text-sm font-semibold tracking-[0.12em] text-gray-950">
+              <h3 className="mt-14 text-sm font-semibold tracking-[0.12em] text-ink">
                 {item.title}
               </h3>
 
-              <p className="mt-4 text-sm leading-6 text-gray-500">
+              <p className="mt-4 text-sm leading-6 text-muted">
                 {item.text}
               </p>
             </div>
           ))}
         </div>
 
-        <div className="mt-20 grid gap-10 border-t border-gray-200 pt-10 md:grid-cols-[1fr_2fr]">
-          <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gray-400">
+        <div className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-[1fr_2fr]">
+          <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-ember">
             Engineering philosophy
           </p>
 
-          <p className="max-w-3xl text-xl leading-relaxed tracking-[-0.04em] text-gray-800 sm:text-2xl">
+          <p className="max-w-3xl text-xl leading-relaxed tracking-[-0.02em] text-ink-soft sm:text-2xl">
             I like understanding the layer underneath the layer — not just
             making something work, but understanding how it gets built,
             packaged, delivered, authenticated and maintained.
